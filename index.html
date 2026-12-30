@@ -666,4 +666,11 @@ sync();persist();draw();
 const def0=def;def=o=>{const r=def0(o);if(isNum(o))r.forEach(row=>row.forEach(k=>{if(k.a==='shift'){k.a='more';k.t=o==='نمادهای بیشتر'?'۱۲۳':'بیشتر';k.w=1.7}else if(k.a==='num')k.t='ابپ'}));return r};
 const run7=run;run=k=>{const a=k?.a;if(a==='more'||(a==='num'&&isNum(S.order))){S.order=a==='num'?S.pref[fam(S.last||'')||S.on[0]]:S.order==='نمادهای بیشتر'?'اعداد و نمادها':'نمادهای بیشتر';sel=null;shift=false;persist();return draw()}return run7(k)};
 draw();
+</script><script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .catch(error => console.error("Service Worker Error:", error));
+  });
+}
 </script></body></html>
