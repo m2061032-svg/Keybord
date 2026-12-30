@@ -9,7 +9,7 @@
   "start_url": "/Keybord/",
   "scope": "/Keybord/",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#10131c",
   "theme_color": "#6750e8",
   "categories": [
